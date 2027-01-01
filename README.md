@@ -73,4 +73,4 @@ jupyter notebook student_dropout_prediction.ipynb
 - Wrote the dataset description: source, features and target variable
 - Worked on the preprocessing pipeline: encoding, scaling and the stratified split
 - Worked on exporting the trained models and the live prediction test
-- Helped write the report and presentation
+- Helped write the report
