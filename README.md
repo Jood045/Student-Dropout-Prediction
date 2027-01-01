@@ -2,7 +2,7 @@
 
 A machine learning project that predicts, after the first academic year, whether a university student will **drop out**, still be **enrolled**, or **graduate**. The goal is to help advisors find students who need support early.
 
-This was a team project for the IT461 Practical Machine Learning course at King Saud University.
+This was a collaborative team project for the IT461 Practical Machine Learning course at King Saud University.
 
 ## Dataset
 
@@ -69,6 +69,8 @@ jupyter notebook student_dropout_prediction.ipynb
 [Full project report (PDF)](docs/project_report.pdf)
 
 ## My contribution
+
+This was a team project, and the work was done collaboratively. My part:
 
 - Wrote the dataset description: source, features and target variable
 - Worked on the preprocessing pipeline: encoding, scaling and the stratified split
